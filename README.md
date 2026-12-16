@@ -148,6 +148,7 @@ RHVoice - это бесплатный многоязычный синтезат�
 
 * [Репозиторий проекта](https://github.com/gromhorse90022110-dot/uis_uiscript)
 * [Онлайн песочница](https://gromhorse90022110-dot.github.io/uis_uiscript/)
+* [Открытые issues](https://github.com/gromhorse90022110-dot/uis_uiscript/issues/1)
 
 ### Wemake-python-styleguide
 Wemake-python-styleguide - это линтер для python, который является плагином [flake8](https://flake8.pycqa.org/en/latest/) с [некоторыми другими плагинами](https://wemake-python-styleguide.readthedocs.io/en/latest/pages/usage/violations/index.html#external-plugins) в качестве зависимостей.

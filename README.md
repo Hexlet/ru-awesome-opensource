@@ -142,6 +142,14 @@ RHVoice - это бесплатный многоязычный синтезат�
 
 [Страница проекта на GitHub](https://github.com/tverio/tverio-team-bot)
 
+### UIscript
+
+Русскоязычный предметно-ориентированный язык программирования (DSL) в одном HTML-файле для быстрого создания браузерных интерфейсов без сборки и зависимостей. Отлично подходит для обучения новичков, прототипирования и изучения того, как устроен парсинг и интерпретация команд.
+
+* [Репозиторий проекта](https://github.com/gromhorse90022110-dot/uis_uiscript)
+* [Онлайн песочница](https://gromhorse90022110-dot.github.io/uis_uiscript/)
+* [Открытые issues](https://github.com/gromhorse90022110-dot/uis_uiscript/issues/1)
+
 ### Wemake-python-styleguide
 Wemake-python-styleguide - это линтер для python, который является плагином [flake8](https://flake8.pycqa.org/en/latest/) с [некоторыми другими плагинами](https://wemake-python-styleguide.readthedocs.io/en/latest/pages/usage/violations/index.html#external-plugins) в качестве зависимостей.
 

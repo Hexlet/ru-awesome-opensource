@@ -9,7 +9,7 @@
 
 # Open-source проекты, в которых можно принять участие
 
-**19 опенсорсных проектов, в которых можно принять участие** — от линтеров и библиотек
+**20 опенсорсных проектов, в которых можно принять участие** — от линтеров и библиотек
 до онлайн-игр и сервисов с открытым трекером задач.
 
 Первый вклад в открытый код — это код в продакшене, ревью от практикующих разработчиков
@@ -106,6 +106,16 @@ js-dos - проект, написанный на C++/WebAssembly/TypeScript, к�
 
 * [Страница проекта на Github](https://github.com/PastVu/pastvu)
 * [Задачи](https://github.com/PastVu/pastvu/issues)
+
+### Proxy Workbench
+
+Бесплатный VPN и бесплатные прокси в одной программе: она сама находит серверы, проверяет их и подключает к тому, который работает. Есть для Windows, macOS, Linux и Android, написана на Python и Java.
+
+Для первого вклада есть небольшие задачи с готовым планом: примеры, переводы, тесты и документация. Отвечаем в тот же день и помогаем довести pull request до слияния.
+
+* [Репозиторий на GitHub](https://github.com/DavidVoitenko/proxy-workbench)
+* [Задачи для первого вклада](https://github.com/DavidVoitenko/proxy-workbench/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+* [Обсуждения, вопросы и связь](https://github.com/DavidVoitenko/proxy-workbench/discussions)
 
 ### pymystem
 

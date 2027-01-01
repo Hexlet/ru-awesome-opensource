@@ -9,7 +9,7 @@
 
 # Open-source проекты, в которых можно принять участие
 
-**19 опенсорсных проектов, в которых можно принять участие** — от линтеров и библиотек
+**21 опенсорсный проект, в котором можно принять участие** — от линтеров и библиотек
 до онлайн-игр и сервисов с открытым трекером задач.
 
 Первый вклад в открытый код — это код в продакшене, ревью от практикующих разработчиков
@@ -100,6 +100,14 @@ js-dos - проект, написанный на C++/WebAssembly/TypeScript, к�
 * [Библиотека natasha на GitHub](https://github.com/natasha/natasha)
 * [Чат пользователей и разработчиков проекта](https://telegram.me/natural_language_processing)
 
+### Ozon Report Parser
+
+[Библиотека на Python](https://github.com/Jicklerk/ozon-report-parser) разбирает начисления Ozon из XLSX и CSV. Помогите [разделить начисления по схемам FBO и FBS](https://github.com/Jicklerk/ozon-report-parser/issues/1), чтобы продавцы могли сравнить итоги для своего склада и склада Ozon.
+
+* [Открытые задачи](https://github.com/Jicklerk/ozon-report-parser/issues)
+* [Как запустить тесты и отправить изменения](https://github.com/Jicklerk/ozon-report-parser/blob/main/CONTRIBUTING.md)
+* Вопросы автору Jicklerk можно задать в комментариях к задаче.
+
 ### PastVU
 
 [PastVu](https://pastvu.com/) — проект по сбору свидетельств прошлого. Взгляд на историю среды обитания человечества. Стек: NodeJS (ExpressJS, Pug, Docker, MongoDB)
@@ -154,6 +162,14 @@ RHVoice - это бесплатный многоязычный синтезат�
 Wemake-python-styleguide - это линтер для python, который является плагином [flake8](https://flake8.pycqa.org/en/latest/) с [некоторыми другими плагинами](https://wemake-python-styleguide.readthedocs.io/en/latest/pages/usage/violations/index.html#external-plugins) в качестве зависимостей.
 
 [Открытые issues](https://github.com/wemake-services/wemake-python-styleguide/issues)
+
+### Wildberries Report Parser
+
+[Библиотека и консольная утилита на Python](https://github.com/Jicklerk/wildberries-report-parser) сверяют детализацию еженедельного отчёта Wildberries с итогом из кабинета продавца. Для первого вклада можно [добавить вывод разницы между суммами](https://github.com/Jicklerk/wildberries-report-parser/issues/1) и проверить его на примере из репозитория. Кабинет продавца для этого не нужен.
+
+* [Открытые задачи](https://github.com/Jicklerk/wildberries-report-parser/issues)
+* [Как запустить тесты и отправить изменения](https://github.com/Jicklerk/wildberries-report-parser/blob/main/CONTRIBUTING.md)
+* Вопросы автору Jicklerk можно задать в комментариях к задаче.
 
 ### WinGit
 

@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=ru-awesome-opensource">
@@ -148,7 +147,6 @@ superblood — это pre-alpha harness для coding-агентов, напис
 ### Tver.io Team Bot
 
 Чат бот для телеграмма
-
 
 [Страница проекта на GitHub](https://github.com/tverio/tverio-team-bot)
 

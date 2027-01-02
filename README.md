@@ -136,6 +136,14 @@ RHVoice - это бесплатный многоязычный синтезат�
 * [Страница проекта на GitHub](https://github.com/RHVoice/RHVoice)
 * [Обсуждение проекта](https://github.com/RHVoice/RHVoice/discussions)
 
+### superblood
+
+superblood — это pre-alpha harness для coding-агентов, написанный на языке Blood (лицензия MIT). Он жёстко ограничивает область изменений каждой задачи (scope-lock), редактирует секреты в выводе, учитывает квоты и RPM при ответах HTTP 429 и позволяет контролировать работу через Telegram. Проект создан 2 января 2027 года и ещё небезопасен для настоящих API-ключей: особенно нужны ревью безопасности и тесты.
+
+* [Репозиторий проекта на GitHub](https://github.com/yanstd888/superblood)
+* [Открытые issues](https://github.com/yanstd888/superblood/issues)
+* [Контакт: мейнтейнер @yanstd888 на GitHub](https://github.com/yanstd888)
+
 ### Tver.io Team Bot
 
 Чат бот для телеграмма
